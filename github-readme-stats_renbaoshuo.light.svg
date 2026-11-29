@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Baoshuo's GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 1301, Total Commits  : 1301, Total Issues: 135, Total PRs: 675, Total PRs Reviewed: 647</desc>
+        <desc id="descId">Total Stars Earned: 1301, Total Commits  : 1301, Total Issues: 135, Total PRs: 677, Total PRs Reviewed: 647</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -66,7 +66,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 24.617887684869775;
+        stroke-dashoffset: 24.612299389868678;
       }
     }
   
@@ -190,7 +190,7 @@
         x="175" 
         y="12.5" 
         data-testid="prs"
-      >675</text>
+      >677</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
